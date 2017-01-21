@@ -15,4 +15,4 @@ This also means that you only need a C compiler (not a C++ compiler) to compile
 `libpresent`. The compiled library can then be used with both C and C++ code.
 (`libpresent` can also be compiled with a C++ compiler without issue.)
 
-For more on compiling `libpresent`, see Compiling Present.
+For more on compiling `libpresent`, see [Compiling Present](Compiling-Present).
