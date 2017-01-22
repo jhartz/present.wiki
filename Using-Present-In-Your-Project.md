@@ -2,7 +2,7 @@ To use Present in your code, just add `#include "present.h"` to your C or C++
 source and link with `libpresent` (which can be compiled as either a shared or
 a static library).
 
-### `present.h`
+### present.h
 
 `present.h` contains the struct definitions for the 6 Present types, and
 includes inline implementations of all the C++ methods (which are just wrappers
@@ -11,7 +11,7 @@ around the C functions).
 `present.h`, and the other related header files that it requires, are in the
 `include/` directory in the Present source code.
 
-### `libpresent`
+### libpresent
 
 `libpresent` contains implementations of the C functions.
 
