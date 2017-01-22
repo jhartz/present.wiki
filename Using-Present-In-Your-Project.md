@@ -4,7 +4,6 @@ a static library).
 
 ### `present.h`
 
-================================================================================
 `present.h` contains the struct definitions for the 6 Present types, and
 includes inline implementations of all the C++ methods (which are just wrappers
 around the C functions).
