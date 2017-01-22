@@ -9,7 +9,8 @@ includes inline implementations of all the C++ methods (which are just wrappers
 around the C functions).
 
 `present.h`, and the other related header files that it requires, are in the
-`include/` directory in the Present source code.
+[include directory](https://github.com/jhartz/present/tree/master/include)
+in the Present source code.
 
 ### libpresent
 
