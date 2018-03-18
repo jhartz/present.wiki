@@ -16,7 +16,6 @@ include `present.h`, which includes all the others.
 | [TimeDelta]  | [time-delta.h]  |
 | [Timestamp]  | [timestamp.h]   |
 
-================================================================================
 `present.h` also defines a shortcut macro called `present_delta` that can be
 used to more easily create instances of the 3 delta types (DayDelta, MonthDelta,
 and TimeDelta). For more, see [present.h].
